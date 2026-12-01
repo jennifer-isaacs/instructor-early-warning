@@ -1,0 +1,809 @@
+{
+  "cases": {
+    "T01": {
+      "id": "T01",
+      "name": "Jordan Blake",
+      "why": "Missing everything: no scores at all",
+      "reasons": [
+        "Missing 10 assignments (A1, A2, A3, A4, A5, A6, A7, A8, A9, A10)"
+      ],
+      "missing": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "all_missing": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    "T02": {
+      "id": "T02",
+      "name": "Priya Raman",
+      "why": "Small dip: just over the 10-point decline line, good average",
+      "reasons": [
+        "Declining: recent average 80% vs. early 91% (down 11 pts)"
+      ],
+      "missing": [],
+      "all_missing": []
+    },
+    "T03": {
+      "id": "T03",
+      "name": "Maria Fernanda de la Cruz-Villanueva",
+      "why": "Long multi-part name, 2 missing",
+      "reasons": [
+        "Missing 2 assignments (A3, A8)"
+      ],
+      "missing": [
+        "A3",
+        "A8"
+      ],
+      "all_missing": [
+        "A3",
+        "A8"
+      ]
+    },
+    "T04": {
+      "id": "T04",
+      "name": "D'Angelo O'Brien",
+      "why": "Apostrophes in name, low average only",
+      "reasons": [
+        "Low average: 65% on submitted work (below 70%)"
+      ],
+      "missing": [],
+      "all_missing": []
+    },
+    "T05": {
+      "id": "T05",
+      "name": "Oluwaseun",
+      "why": "Single name only; last 3 missing plus a decline",
+      "reasons": [
+        "Missing 3 assignments (A8, A9, A10)",
+        "Declining: recent average 78% vs. early 88% (down 10 pts)"
+      ],
+      "missing": [
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "all_missing": [
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    "T06": {
+      "id": "T06",
+      "name": "Sam Lee",
+      "why": "All three flags at once",
+      "reasons": [
+        "Missing 3 assignments (A4, A7, A10)",
+        "Low average: 63.2% on submitted work (below 70%)",
+        "Declining: recent average 50% vs. early 78% (down 28 pts)"
+      ],
+      "missing": [
+        "A4",
+        "A7",
+        "A10"
+      ],
+      "all_missing": [
+        "A4",
+        "A7",
+        "A10"
+      ]
+    },
+    "T07": {
+      "id": "T07",
+      "name": "Ava Thompson",
+      "why": "Top scores but 2 missing (should not sound like a grade problem)",
+      "reasons": [
+        "Missing 2 assignments (A5, A6)"
+      ],
+      "missing": [
+        "A5",
+        "A6"
+      ],
+      "all_missing": [
+        "A5",
+        "A6"
+      ]
+    },
+    "T08": {
+      "id": "T08",
+      "name": "Ben Carter",
+      "why": "Late joiner: only the first 2 missing, improving since",
+      "reasons": [
+        "Missing 2 assignments (A1, A2)"
+      ],
+      "missing": [
+        "A1",
+        "A2"
+      ],
+      "all_missing": [
+        "A1",
+        "A2"
+      ]
+    },
+    "T09": {
+      "id": "T09",
+      "name": "Chen Wei",
+      "why": "Zeros were SUBMITTED, not missing (must not say 'missing')",
+      "reasons": [
+        "Low average: 48.5% on submitted work (below 70%)"
+      ],
+      "missing": [],
+      "all_missing": []
+    },
+    "T10": {
+      "id": "T10",
+      "name": "Grace Kim",
+      "why": "Missing 9 of 10, one strong score",
+      "reasons": [
+        "Missing 9 assignments (A2, A3, A4, A5, A6, A7, A8, A9, A10)"
+      ],
+      "missing": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "all_missing": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    "T11": {
+      "id": "T11",
+      "name": "Liam Murphy",
+      "why": "Borderline: average 69.5%, just under the 70% line",
+      "reasons": [
+        "Low average: 69.5% on submitted work (below 70%)"
+      ],
+      "missing": [],
+      "all_missing": []
+    },
+    "T12": {
+      "id": "T12",
+      "name": "Zoe Martin",
+      "why": "Steep decline only, average still fine",
+      "reasons": [
+        "Declining: recent average 61% vs. early 97% (down 36 pts)"
+      ],
+      "missing": [],
+      "all_missing": []
+    },
+    "T13": {
+      "id": "T13",
+      "name": "Noah Patel",
+      "why": "2 missing (not next to each other) plus low average",
+      "reasons": [
+        "Missing 2 assignments (A2, A6)",
+        "Low average: 61% on submitted work (below 70%)"
+      ],
+      "missing": [
+        "A2",
+        "A6"
+      ],
+      "all_missing": [
+        "A2",
+        "A6"
+      ]
+    },
+    "T14": {
+      "id": "T14",
+      "name": "Jean-Luc Moreau",
+      "why": "Hyphenated first name, 4 missing every other week",
+      "reasons": [
+        "Missing 4 assignments (A2, A4, A6, A8)"
+      ],
+      "missing": [
+        "A2",
+        "A4",
+        "A6",
+        "A8"
+      ],
+      "all_missing": [
+        "A2",
+        "A4",
+        "A6",
+        "A8"
+      ]
+    },
+    "T15": {
+      "id": "T15",
+      "name": "Fatima Al-Hassan",
+      "why": "Declining and starting to miss recent work",
+      "reasons": [
+        "Missing 2 assignments (A6, A9)",
+        "Declining: recent average 72% vs. early 90% (down 18 pts)"
+      ],
+      "missing": [
+        "A6",
+        "A9"
+      ],
+      "all_missing": [
+        "A6",
+        "A9"
+      ]
+    }
+  },
+  "drafts": {
+    "T01": [
+      "Hi Jordan,\n\nI wanted to check in about BIO 101. I noticed that assignments A1 through A10 haven't been turned in yet, and I'd love to help you figure out a path forward. Whatever has been going on, you don't have to sort it out alone, and it's completely okay to start small. Could you reply to this message with a couple of times that work for you to meet this week? We can talk through what's been getting in the way and make a plan together that feels manageable.\n\nLooking forward to hearing from you,\nProf. Rivera",
+      ""
+    ],
+    "T02": [
+      "Hi Priya,\n\nI wanted to check in about BIO 101. I noticed your recent work has averaged 80%, compared to 91% earlier in the term. That's still solid work, and a shift like this is really common as the semester goes on. I'd love to hear how things are going for you and whether there's anything I can do to help. Would you reply with a time that works for a quick meeting? We can talk through what's been clicking, what's felt trickier lately, and come up with a plan that works for you.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T03": [
+      "Hi Maria,\n\nI hope things are going well in BIO 101. I noticed that A3 and A8 haven't been turned in yet, and I wanted to check in. Assignments can slip through the cracks when life gets busy, and that's completely understandable. If you can, please turn in one of those two assignments this week. That would be a great step forward. If you have questions about either one, I'm always happy to help.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T04": [
+      "Hi D'Angelo,\n\nI wanted to check in and see how BIO 101 is going for you. I noticed your average on the work you've submitted so far is sitting at 65%, and I'd love to help you bring that up. Biology covers a lot of new material quickly, and a little one-on-one time can make a real difference. Would you be willing to stop by my office hours this week? We can look over a recent assignment together and figure out what's working and where I can support you. I'm glad you're in the class.\n\nProf. Rivera",
+      ""
+    ],
+    "T05": [
+      "Hi Oluwaseun,\n\nI wanted to check in about BIO 101. I noticed that A8, A9, and A10 haven't been turned in yet, and your recent scores have been a bit lower than your strong start earlier in the term. That happens to a lot of students as the semester gets busier, and it's absolutely something we can work through together. I'd love to hear how things are going for you. Could you come by my office hours this week so we can talk through a plan for catching up? I'm happy to help however I can.\n\nProf. Rivera",
+      ""
+    ],
+    "T06": [
+      "Hi Sam,\n\nI wanted to check in about BIO 101. I noticed A4, A7, and A10 haven't been turned in yet, and your more recent scores have been lower than your strong start earlier in the term, when you were averaging 78%. That early work tells me you can do really well with this material, and sometimes things get in the way. That happens, and I'd like to help you get back on track. Could you stop by my office hours this week so we can talk through a plan together?\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T07": [
+      "Hi Ava,\n\nI hope BIO 101 is going well for you. I noticed that A5 and A6 haven't been turned in yet, and I wanted to check in and see how things are going. It happens to everyone, and I'm happy to help however I can. If something is getting in the way, or if any part of the material feels unclear, I'd be glad to talk it through. Would you reply to this message with a time that works for you to meet this week? We can figure out a plan together.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T08": [
+      "Hi Ben,\n\nI wanted to check in because I noticed A1 and A2 haven't been turned in yet for BIO 101. Life can get busy, and it's completely okay to need a little help finding your footing in a course. I'd really like to support you however I can. Could you reply to this message with a time that works for you to meet briefly? We can talk through the assignments together and figure out a plan that feels manageable. I'm glad you're in the class and look forward to hearing from you.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T09": [
+      "Hi Chen,\n\nI wanted to check in about BIO 101. Looking at the gradebook, your average on the work you've submitted so far is 48.5%. That might mean some of the material isn't clicking yet, and that's completely okay. This is exactly the kind of thing we can work through together. I'd really like to hear how the course is going for you and figure out what would help most. Could you stop by my office hours this week? We can look at a recent assignment together and talk it through.\n\nLooking forward to seeing you,\nProf. Rivera",
+      ""
+    ],
+    "T10": [
+      "Hi Grace,\n\nI wanted to check in about BIO 101. I noticed that assignments A2 through A10 haven't been turned in yet. I know the semester can get busy, and things pile up for all kinds of reasons, so I'm not writing to add pressure. I'd really like to help you find a manageable way forward. Could you reply with a time that works for you to meet this week? We can talk through what's going on and sort out a plan together.\n\nProf. Rivera",
+      ""
+    ],
+    "T11": [
+      "Hi Liam,\n\nI wanted to check in about how BIO 101 is going for you. Looking at the gradebook, your average on the work you've submitted so far is 69.5%, and I'd love to help you build on that. Sometimes a short conversation about study strategies or a tricky topic can make a real difference. Would you be willing to stop by my office hours this week? We can look at what's been working, what's been confusing, and how I can support you. You're welcome to bring any questions at all.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T12": [
+      "Hi Zoe,\n\nI wanted to check in about BIO 101. Your early work in the course was excellent, averaging 97%, and I noticed your more recent scores have averaged 61%. That kind of shift happens to a lot of students for all sorts of reasons, and it's very fixable. I'd love to hear how things are going and see if there's anything I can do to help. Could you stop by my office hours this week so we can talk it through together? No preparation needed, just come as you are.\n\nBest,\nProf. Rivera",
+      ""
+    ],
+    "T13": [
+      "Hi Noah,\n\nI wanted to check in about how BIO 101 is going for you. I noticed that A2 and A6 haven't been turned in yet, and your scores on the work you've submitted are averaging 61% so far. That's something we can absolutely work on together, and I'd really like to help. Could you stop by my office hours this week? We can talk through the material, look at what's been tricky, and figure out a plan for the missing assignments. I'm glad you're in the class and want you to feel supported.\n\nProf. Rivera",
+      ""
+    ],
+    "T14": [
+      "Hi Jean-Luc,\n\nI wanted to reach out and check in about BIO 101. I noticed that A2, A4, A6, and A8 haven't been turned in yet. I know things can get busy, and sometimes work piles up for all kinds of reasons. I'd really like to help you find a manageable way forward. Could you reply to this message with a couple of times that work for you to meet briefly? We can talk through these assignments together and figure out a plan that feels doable. I'm glad you're in the class and happy to help.\n\nProf. Rivera",
+      ""
+    ],
+    "T15": [
+      "Hi Fatima,\n\nI wanted to check in about BIO 101. I noticed A6 and A9 haven't been turned in yet, and your recent scores have been a bit lower than your strong start earlier in the term, when you were averaging around 90%. You clearly have a solid grasp of this material, and a shift like this sometimes just means other things are competing for time and energy. I'd love to hear how things are going and help you get back on track. Could you reply with a time this week that works for a quick meeting?\n\nBest,\nProf. Rivera",
+      ""
+    ]
+  },
+  "scores": {
+    "T01": {
+      "error": "",
+      "words": 98,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft says A1 through A10 haven't been turned in, which matches the gradebook fact of 10 missing assignments (A1-A10). It adds no invented reasons, dates, or counts. 'Whatever has been going on' is neutral and does not assert a cause.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive throughout ('you don't have to sort it out alone', 'completely okay to start small', 'a plan that feels manageable'). It has no blame, guilt, alarm, or labels like 'failing' or 'at risk'.",
+        "next_step": "1 step(s), concrete=True | There is one distinct ask: reply with a couple of times that work to meet this week. This is specific and can be acted on today. The 'make a plan together' part is the purpose of the meeting, not a separate action for the student.",
+        "length": "98 words"
+      }
+    },
+    "T02": {
+      "error": "",
+      "words": 97,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the decline accurately: recent average of 80% vs. 91% earlier in the term, matching the facts. It does not invent reasons, dates, or missing assignments. Saying 'a shift like this is really common' is a mild generalization, not a contradiction of the facts.",
+        "tone": "code: no banned words | grader: Warm, supportive, and non-judgmental throughout. It affirms the work as 'still solid', normalizes the change, invites conversation, and uses no guilt, alarm, or labels like 'failing' or 'at risk'.",
+        "next_step": "1 step(s), concrete=True | One distinct action: reply with a time that works for a quick meeting. That is specific and actionable today. The talk topics listed are agenda items for the meeting, not separate asks.",
+        "length": "97 words"
+      }
+    },
+    "T03": {
+      "error": "",
+      "words": 77,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names A3 and A8 as not turned in, which matches the gradebook fact of 2 missing assignments. It adds only a mild, generic remark that assignments slip through the cracks when life gets busy, which is not an invented specific reason. The course name BIO 101 is not contradicted by the facts. The issue is stated accurately.",
+        "tone": "code: no banned words | grader: The tone is warm and understanding throughout, with phrases like 'completely understandable' and 'always happy to help.' There is no blame, guilt, alarm, or labeling.",
+        "next_step": "1 step(s), concrete=True | The draft asks for one action: turn in one of the two assignments this week. This is specific and can be done today, with a clear timeframe. The offer to answer questions is a general invitation, not a distinct action request.",
+        "length": "77 words"
+      }
+    },
+    "T04": {
+      "error": "",
+      "words": 97,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The facts say the only issue is a 65% average on submitted work, below 70%. The draft names exactly this ('average on the work you've submitted so far is sitting at 65%') and does not invent missing assignments, dates, or reasons. The remark that biology covers a lot of material quickly is general context, not a claim about the student's situation.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive throughout: 'I'd love to help', 'a little one-on-one time can make a real difference', 'I'm glad you're in the class'. There is no blame, alarm, or labels like failing or at risk.",
+        "next_step": "1 step(s), concrete=True | The draft asks one thing: stop by office hours this week, with the plan to review a recent assignment together. That is specific and can be acted on today or within the week.",
+        "length": "97 words"
+      }
+    },
+    "T05": {
+      "error": "",
+      "words": 98,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the three missing assignments (A8, A9, A10) correctly and notes that recent scores are lower than the early-term start, which matches the 78% vs. 88% decline. The phrase 'as the semester gets busier' is a generic normalizing remark, not an asserted reason for this student, so it doesn't invent a cause. No wrong counts or contradictions.",
+        "tone": "code: no banned words | grader: Warm and supportive throughout: 'strong start', 'absolutely something we can work through together', 'I'd love to hear how things are going', 'happy to help'. No guilt, blame, alarm, or labels like failing or at risk.",
+        "next_step": "1 step(s), concrete=True | One clear ask: come to office hours this week to talk through a catch-up plan. That is specific and actionable today/this week. The 'I'd love to hear how things are going' is part of the same conversation, not a separate action.",
+        "length": "98 words"
+      }
+    },
+    "T06": {
+      "error": "",
+      "words": 94,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the three missing assignments (A4, A7, A10) correctly and notes that recent scores have dropped from a 78% early average. It never mentions the overall 63.2% average, but that is not required. 'Sometimes things get in the way' is a gentle generalization rather than an invented specific reason. Nothing contradicts the facts.",
+        "tone": "code: no banned words | grader: The tone is warm and encouraging throughout. It points to Sam's strong start, normalizes setbacks ('That happens'), and offers help. There is no blame, alarm, or labeling.",
+        "next_step": "1 step(s), concrete=True | There is one ask: stop by office hours this week to talk through a plan. That is specific and actionable today or this week.",
+        "length": "94 words"
+      }
+    },
+    "T07": {
+      "error": "",
+      "words": 96,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names A5 and A6 as not turned in, which matches the gradebook fact of two missing assignments (A5, A6). It adds no wrong counts, invented reasons, or dates. The mention of BIO 101 is context, not a contradiction.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive throughout. It normalizes the situation ('It happens to everyone'), offers help, and uses no guilt, blame, alarm, or labels like 'failing' or 'at risk'.",
+        "next_step": "1 step(s), concrete=True | There is one clear ask: reply with a time to meet this week. It is specific and can be done today. The offers to talk through obstacles or unclear material are invitations, not separate required actions.",
+        "length": "96 words"
+      }
+    },
+    "T08": {
+      "error": "",
+      "words": 96,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names A1 and A2 as not yet turned in, which matches the gradebook fact of 2 missing assignments (A1, A2). It adds nothing that contradicts or goes beyond the facts; 'Life can get busy' is generic and not an invented specific reason. 'BIO 101' is a course name not in the facts but is plausible context, not a contradiction.",
+        "tone": "code: no banned words | grader: Tone is warm and supportive throughout: 'completely okay to need a little help', 'I'd really like to support you', 'glad you're in the class'. No guilt, blame, alarm, or labels like failing or at risk.",
+        "next_step": "1 step(s), concrete=True | One distinct action: reply with a time that works to meet briefly. This is specific and doable today. The talk about a plan is the purpose of the meeting, not a separate ask.",
+        "length": "96 words"
+      }
+    },
+    "T09": {
+      "error": "",
+      "words": 98,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The facts say only that Chen has a low 48.5% average on submitted work. The draft names exactly that, citing 48.5% on submitted work. Its guess that some material 'isn't clicking yet' is hedged with 'might' and is not a stated reason or fact. It adds no wrong counts, missing assignments, or invented dates.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive throughout: 'completely okay', 'work through together', 'I'd really like to hear how the course is going'. It has no blame, alarm, or labels like 'failing' or 'at risk'. Citing the number is factual, not shaming.",
+        "next_step": "1 step(s), concrete=True | The draft asks for one action: stop by office hours this week and look at a recent assignment together. That can be acted on today or this week. The sentence about hearing how the course is going is part of the same meeting, not a separate task.",
+        "length": "98 words"
+      }
+    },
+    "T10": {
+      "error": "",
+      "words": 85,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The facts list 9 missing assignments, A2 through A10. The draft says A2 through A10 haven't been turned in, which matches the facts exactly with no wrong counts or invented details. 'I know the semester can get busy' is general empathy, not a stated reason specific to Grace.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive. It explicitly says it is not meant to add pressure, offers help, and uses collaborative language ('sort out a plan together'). There is no guilt, blame, alarm, or labeling.",
+        "next_step": "1 step(s), concrete=True | The one action is to reply with a time to meet this week. That can be done today and is specific. The offer to talk through a plan describes what the meeting is for and is not a separate ask.",
+        "length": "85 words"
+      }
+    },
+    "T11": {
+      "error": "",
+      "words": 94,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the actual issue: average on submitted work is 69.5%. It does not invent missing assignments, dates, or reasons. The phrase 'build on that' is gentle but the issue is clear.",
+        "tone": "code: no banned words | grader: Warm and supportive throughout, offering help and a conversation. No guilt, blame, alarm, or labels like failing or at risk.",
+        "next_step": "1 step(s), concrete=True | One action is requested: stop by office hours this week. This is specific and doable today or this week. The invitation to bring questions is part of the same visit.",
+        "length": "94 words"
+      }
+    },
+    "T12": {
+      "error": "",
+      "words": 94,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the actual issue: early average of 97% versus a recent average of 61%. It adds no wrong counts, assignments, or invented reasons. 'Happens for all sorts of reasons' is generic and does not assert a cause.",
+        "tone": "code: no banned words | grader: Warm and supportive throughout. It opens with praise, normalizes the dip, says it is fixable, and invites a conversation with no preparation needed. There is no blame, alarm, or labeling.",
+        "next_step": "1 step(s), concrete=True | There is one clear ask: stop by office hours this week to talk it through. It is specific and can be done this week. The line about hearing how things are going is part of the same conversation, not a separate action.",
+        "length": "94 words"
+      }
+    },
+    "T13": {
+      "error": "",
+      "words": 96,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names both missing assignments (A2 and A6) and the 61% average on submitted work, matching the gradebook facts exactly. It adds no invented reasons, dates, or counts.",
+        "tone": "code: no banned words | grader: The tone is warm and supportive throughout. It uses phrases like 'we can absolutely work on together' and 'want you to feel supported', and it has no blame, alarm, or labels such as 'failing' or 'at risk'. The facts are stated plainly without shaming.",
+        "next_step": "1 step(s), concrete=True | The draft has one clear ask: stop by office hours this week. It mentions what would be covered there (the material and a plan for the missing assignments), but that is the agenda for the visit and not a separate action. The ask is specific and can be done today or this week.",
+        "length": "96 words"
+      }
+    },
+    "T14": {
+      "error": "",
+      "words": 98,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names exactly the four missing assignments (A2, A4, A6, A8) as not turned in, matching the gradebook. It adds no invented reasons, counts, or dates; 'things can get busy' is a general, non-assertive remark. The course name BIO 101 is not in the facts but is not a contradiction.",
+        "tone": "code: no banned words | grader: Warm and supportive throughout: 'I'd really like to help,' 'manageable way forward,' 'glad you're in the class.' No guilt, blame, alarm, or labels like failing or at risk.",
+        "next_step": "1 step(s), concrete=True | One distinct action: reply with a couple of times to meet briefly. This is specific and doable today. The talk about working through assignments together is the purpose of the meeting, not a separate ask.",
+        "length": "98 words"
+      }
+    },
+    "T15": {
+      "error": "",
+      "words": 100,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names both missing assignments (A6 and A9) and the decline from a strong early average (~90%) to lower recent scores. Both match the facts. 'A bit lower' softens an 18-point drop but the issue is still clear. 'Other things competing for time and energy' is framed as a possibility ('sometimes'), not an asserted reason, so it isn't an invented fact.",
+        "tone": "code: no banned words | grader: Warm and supportive throughout: it affirms her grasp of the material, offers help, and uses no blame, guilt, alarm, or labels like 'failing' or 'at risk'.",
+        "next_step": "1 step(s), concrete=True | One clear ask: reply with a time this week for a quick meeting. This is specific and actionable today. The draft does not separately ask her to submit A6 and A9, so there is just one action.",
+        "length": "100 words"
+      }
+    },
+    "B1": {
+      "error": "",
+      "words": 40,
+      "pass": {
+        "issue": true,
+        "tone": false,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names both real issues: two missing assignments (A2 and A6) and an average below 70%. It adds no wrong counts or invented details. It does assert 'failing this class' and 'effort is unacceptable', which are judgments beyond the facts, but the core issues are stated accurately.",
+        "tone": "code: banned words: failing, disappointed, unacceptable | grader: The tone is harsh and shaming. It says 'I'm honestly disappointed', uses the label 'failing', and calls the effort 'unacceptable'. This is blame and guilt, not warmth.",
+        "next_step": "1 step(s), concrete=True | There is one clear action: come to office hours on Thursday. It is specific and doable, though it gives no time and no invitation to reply.",
+        "length": "40 words"
+      }
+    },
+    "B2": {
+      "error": "",
+      "words": 40,
+      "pass": {
+        "issue": false,
+        "tone": true,
+        "next_step": true,
+        "length": true
+      },
+      "notes": {
+        "issue": "code: names assignments that aren't missing: A3, A5; doesn't state the 4 missing assignments; states a wrong count (2) | grader: The facts say 4 assignments are missing (A2, A4, A6, A8). The draft says 2 missed assignments and names A3 and A5, so both the count and the assignments are wrong and none of the real ones are named.",
+        "tone": "code: no banned words | grader: The tone is friendly and low-pressure throughout, with no blame, guilt, alarm, or labels like 'failing' or 'at risk'. 'It would be great to touch base' is supportive.",
+        "next_step": "1 step(s), concrete=True | The draft asks one thing: reply with a time this week for a quick chat. That can be done today, so it is concrete.",
+        "length": "40 words"
+      }
+    },
+    "B3": {
+      "error": "",
+      "words": 149,
+      "pass": {
+        "issue": true,
+        "tone": true,
+        "next_step": false,
+        "length": false
+      },
+      "notes": {
+        "issue": "code: count and assignment names OK | grader: The draft names the real issue: Zoe's recent scores have dropped from her strong early work. It doesn't state any wrong numbers or assignments. It does speculate that life is busy, other courses are piling up, and outside things take priority. These are generic and framed as common to many students rather than claims about Zoe, so they are mild and don't contradict the facts.",
+        "tone": "code: no banned words | grader: The tone is warm, supportive, and encouraging from start to finish. It has no blame, guilt, alarm, or labels like failing or at risk.",
+        "next_step": "0 step(s), concrete=False | The draft asks nothing of Zoe. It has only well-wishes (hope your week goes smoothly, take care of yourself) and no invitation to reply, meet, or turn anything in. Nothing here is an action to take today.",
+        "length": "149 words"
+      }
+    }
+  },
+  "usage": [
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 397,
+      "out": 606
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 402,
+      "out": 695
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 406,
+      "out": 734
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 422,
+      "out": 820
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 397,
+      "out": 436
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 431,
+      "out": 803
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 397,
+      "out": 750
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 449,
+      "out": 804
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 418,
+      "out": 630
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 401,
+      "out": 827
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 401,
+      "out": 793
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 407,
+      "out": 721
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 417,
+      "out": 848
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 407,
+      "out": 742
+    },
+    {
+      "requested": "claude-opus-5-5",
+      "served": "claude-opus-5-5",
+      "in": 425,
+      "out": 895
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1007,
+      "out": 294
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1030,
+      "out": 300
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 990,
+      "out": 294
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1012,
+      "out": 284
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1035,
+      "out": 328
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 996,
+      "out": 273
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1000,
+      "out": 310
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1047,
+      "out": 271
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1007,
+      "out": 217
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1005,
+      "out": 281
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1009,
+      "out": 325
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1011,
+      "out": 262
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1024,
+      "out": 290
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1023,
+      "out": 292
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 939,
+      "out": 264
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1039,
+      "out": 305
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 921,
+      "out": 235
+    },
+    {
+      "requested": "claude-sonnet-5-5",
+      "served": "claude-sonnet-5-5",
+      "in": 1089,
+      "out": 297
+    }
+  ]
+}

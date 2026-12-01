@@ -45,4 +45,5 @@ The page times your review and estimates the time saved: approved messages × 4 
 - `sample_gradebook.csv`: the generated sample data
 - `message_drafts.py`: the Claude prompt and API call that draft check-in messages
 - `review_screen.py`: the review screen (edit, approve/skip, timer, download)
+- `eval.py`: tests the message drafts on 15 fixed students (plus 3 bad examples to check the grader) and writes `eval_results.md`. Run `.venv/bin/python eval.py` after changing the prompt; it costs about $0.35.
 - `.env.example`: template for your API key (copy it to `.env`, which is git-ignored)

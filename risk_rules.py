@@ -6,6 +6,8 @@ Every rule returns a plain-English reason when it fires, so instructors
 can see exactly WHY a student was flagged (no black box).
 """
 
+import math
+
 import pandas as pd
 
 # Default thresholds. The app lets the instructor adjust these.
@@ -15,6 +17,15 @@ DEFAULTS = {
     "decline_points": 10,   # flag if recent average dropped this many points vs. early average
     "window": 3,            # how many assignments count as "early" and "recent"
 }
+
+
+def _pct_below(value):
+    """
+    Show an average that is BELOW a threshold, rounded DOWN to one decimal place,
+    dropping a trailing ".0" (65.0 -> "65", 69.5 -> "69.5", 69.96 -> "69.9").
+    Normal rounding could turn 69.5% into "70% (below 70%)", which reads wrong.
+    """
+    return f"{math.floor(value * 10) / 10:.1f}".removesuffix(".0")
 
 
 def check_student(scores, settings=DEFAULTS):
@@ -38,7 +49,7 @@ def check_student(scores, settings=DEFAULTS):
     if len(submitted) > 0:
         avg = submitted.mean()
         if avg < settings["min_average"]:
-            reasons.append(f"Low average: {avg:.0f}% on submitted work (below {settings['min_average']}%)")
+            reasons.append(f"Low average: {_pct_below(avg)}% on submitted work (below {settings['min_average']}%)")
 
     # Rule 3: Declining performance (first few submitted vs. last few submitted)
     if len(submitted) >= window * 2:

@@ -6,6 +6,8 @@ Upload a gradebook CSV and see which students are at risk, and why.
 Run:  streamlit run app.py
 """
 
+import os
+
 import pandas as pd
 import streamlit as st
 
@@ -39,11 +41,24 @@ st.sidebar.caption(
 uploaded = st.file_uploader(
     "Gradebook CSV (columns: student_id, student_name, A1, A2, ...)", type="csv")
 
-if uploaded is None:
-    st.info("Upload a CSV to begin. Try `sample_gradebook.csv` from this project.")
+SAMPLE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sample_gradebook.csv")
+
+if uploaded is not None:
+    st.session_state.use_sample = False  # an uploaded file always wins over the sample
+elif not st.session_state.get("use_sample"):
+    st.info("Upload a gradebook CSV to begin, or try the app with a sample class of 40 "
+            "made-up students.")
+    if st.button("Try it with sample data", type="primary"):
+        st.session_state.use_sample = True
+        st.rerun()
     st.stop()
 
-gradebook = pd.read_csv(uploaded)
+if uploaded is not None:
+    gradebook = pd.read_csv(uploaded)
+else:
+    gradebook = pd.read_csv(SAMPLE_FILE)
+    st.success("Showing the sample gradebook: 40 made-up students, 10 assignments. "
+               "Upload your own CSV above to replace it.")
 
 required = {"student_id", "student_name"}
 if not required.issubset(gradebook.columns):

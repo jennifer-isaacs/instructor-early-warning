@@ -61,13 +61,13 @@ cp .env.example .env        # then paste your key after ANTHROPIC_API_KEY=
 .venv/bin/streamlit run app.py
 ```
 
-Open the page, upload `sample_gradebook.csv` (fake data, included), and click **Draft messages with Claude**. To re-run the eval: `.venv/bin/python eval.py` (about $0.35).
+Open the page, click **Try it with sample data** (40 made-up students), and click **Draft messages with Claude**. To re-run the eval: `.venv/bin/python eval.py` (about $0.35).
 
 Your key stays in `.env`, which is git-ignored.
 
 ## Deploy (Streamlit Community Cloud)
 
-Point the app at `app.py`. Then, in the app's **Settings → Secrets**, add:
+Point the app at `app.py`. Under **Advanced settings**, choose **Python 3.12**, which the pinned `requirements.txt` was checked against. Python can't be changed after deploying without redeploying. Then add this under **Secrets**:
 
 ```toml
 ANTHROPIC_API_KEY = "sk-ant-..."

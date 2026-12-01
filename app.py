@@ -9,6 +9,7 @@ Run:  streamlit run app.py
 import pandas as pd
 import streamlit as st
 
+from review_screen import render_review
 from risk_rules import DEFAULTS, flag_students
 
 st.set_page_config(page_title="Instructor Early Warning", layout="wide")
@@ -74,6 +75,8 @@ else:
         flagged, hide_index=True, width="stretch",
         column_config={"reasons": st.column_config.TextColumn("Why flagged", width="large")},
     )
+    # --- Draft and review check-in messages (never sent automatically) ---
+    render_review(flagged)
 
 # --- Everything else, for reference ---
 with st.expander("All students"):

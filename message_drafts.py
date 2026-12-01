@@ -5,7 +5,7 @@ Kept separate from the web page so the prompt and API call are easy to find and 
 This module only WRITES DRAFTS. It never sends anything to students. Sending is
 always a manual step the instructor takes outside this app.
 
-Your API key is read from the .env file (ANTHROPIC_API_KEY=...). See README.md.
+The API key comes from Streamlit secrets when deployed, or the .env file locally. See get_client().
 """
 
 import os
@@ -34,18 +34,40 @@ reply with a time to meet, or turn in one missing assignment this week). Do not 
 Return only the message text."""
 
 
+def _key_from_streamlit_secrets():
+    """Deployed (Streamlit Community Cloud): the key is set in the app's Secrets settings."""
+    try:
+        import streamlit as st
+        return st.secrets.get("ANTHROPIC_API_KEY")
+    except Exception:  # no secrets configured (the normal case when running locally)
+        return None
+
+
+def _key_from_env_file():
+    """Local: the key is in the git-ignored .env file. Re-read on every call, so a
+    newly pasted key works without restarting the app."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    return dotenv_values(path).get("ANTHROPIC_API_KEY")
+
+
 def get_client():
-    """Create the API client. Raises a clear error if the key is missing."""
-    # Re-read .env every time, so a newly pasted key works without restarting the app.
-    key = dotenv_values(os.path.join(os.path.dirname(__file__), ".env")).get("ANTHROPIC_API_KEY")
-    if key:
-        os.environ["ANTHROPIC_API_KEY"] = key.strip()
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        raise RuntimeError(
-            "No API key found. Open the .env file in this project and paste your key "
-            "after ANTHROPIC_API_KEY=, save it, then click the button again."
-        )
-    return anthropic.Anthropic()
+    """
+    Create the API client. Looks for the key in this order:
+      1. Streamlit secrets (when deployed)
+      2. the .env file (when running locally)
+      3. an ANTHROPIC_API_KEY environment variable
+    Raises a clear error if none is set.
+    """
+    for source in (_key_from_streamlit_secrets, _key_from_env_file,
+                   lambda: os.environ.get("ANTHROPIC_API_KEY")):
+        key = (source() or "").strip()
+        if key:
+            return anthropic.Anthropic(api_key=key)
+    raise RuntimeError(
+        "No API key found. Locally: open the .env file in this project, paste your key "
+        "after ANTHROPIC_API_KEY=, save it, then click the button again. Deployed: add "
+        "ANTHROPIC_API_KEY to the app's Secrets in Streamlit settings."
+    )
 
 
 def _build_request(student_name, reasons, instructor_name, course_name):

@@ -65,6 +65,16 @@ Open the page, upload `sample_gradebook.csv` (fake data, included), and click **
 
 Your key stays in `.env`, which is git-ignored.
 
+## Deploy (Streamlit Community Cloud)
+
+Point the app at `app.py`. Then, in the app's **Settings → Secrets**, add:
+
+```toml
+ANTHROPIC_API_KEY = "sk-ant-..."
+```
+
+The app uses Streamlit secrets when deployed and falls back to `.env` locally. To limit cost, each browser session can generate at most 20 drafts, counting redrafts (`MAX_DRAFTS_PER_SESSION` in `review_screen.py`). A visitor could start a new session to get more, so also set a monthly spend limit on the API key in the Claude Console.
+
 ## What I'd build next
 
 - **Test with real instructors.** Measure actual review time and whether students reply, instead of relying on the 4-minute estimate.

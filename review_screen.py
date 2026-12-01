@@ -19,6 +19,18 @@ from message_drafts import draft_all, draft_message, get_client
 MINUTES_PER_MESSAGE_FROM_SCRATCH = 4
 STATUSES = ["Pending", "Approved", "Skipped"]
 
+# The public demo pays for every draft, so each browser session gets at most this many
+# (first drafts and redrafts both count). Raise it here if you run the app privately.
+MAX_DRAFTS_PER_SESSION = 20
+
+
+def _drafts_left():
+    return MAX_DRAFTS_PER_SESSION - st.session_state.get("drafts_used", 0)
+
+
+def _use_drafts(n):
+    st.session_state.drafts_used = st.session_state.get("drafts_used", 0) + n
+
 
 def _msg_key(sid):
     return f"msg_{sid}"
@@ -29,7 +41,7 @@ def _status_key(sid):
 
 
 def _generate_drafts(flagged, instructor_name, course_name):
-    """Draft a message for every flagged student and reset the review timer."""
+    """Draft a message for each flagged student (up to the session limit) and reset the timer."""
     students = [
         {
             "student_id": row.student_id,
@@ -38,8 +50,9 @@ def _generate_drafts(flagged, instructor_name, course_name):
             "reasons": row.reasons.split("; "),
         }
         for row in flagged.itertuples()
-    ]
+    ][:_drafts_left()]  # flagged is sorted highest risk first, so those get drafted first
     get_client()  # fails fast with a clear message if the API key is missing
+    _use_drafts(len(students))
     bar = st.progress(0.0, text="Drafting messages...")
     results = draft_all(
         students, instructor_name, course_name,
@@ -55,12 +68,16 @@ def _generate_drafts(flagged, instructor_name, course_name):
         st.session_state[_status_key(s["student_id"])] = "Pending"
 
     st.session_state.drafts = students
+    st.session_state.not_drafted = len(flagged) - len(students)
     st.session_state.review_started_at = time.time()
     st.session_state.review_finished_at = None
 
 
 def _redraft_one(student, instructor_name, course_name):
     """Button callback: replace one draft with a fresh one."""
+    if _drafts_left() <= 0:
+        return
+    _use_drafts(1)
     text, error = draft_message(
         get_client(), student["student_name"], student["reasons"], instructor_name, course_name)
     student["error"] = error
@@ -113,23 +130,37 @@ def render_review(flagged):
     course_name = c2.text_input("Course name (optional)", placeholder="e.g. BIO 101")
 
     has_drafts = "drafts" in st.session_state
-    label = "Redraft all messages" if has_drafts else f"Draft {len(flagged)} messages with Claude"
-    if st.button(label, type="secondary" if has_drafts else "primary"):
+    left_now = _drafts_left()
+    to_draft = min(len(flagged), max(left_now, 0))
+    label = f"Redraft {to_draft} messages" if has_drafts else f"Draft {to_draft} messages with Claude"
+    clicked = st.button(label, type="secondary" if has_drafts else "primary", disabled=to_draft == 0)
+    st.caption(f"Demo limit: {MAX_DRAFTS_PER_SESSION - left_now} of {MAX_DRAFTS_PER_SESSION} "
+               "drafts used this session (redrafts count too).")
+    if to_draft == 0:
+        st.info("You've reached this session's draft limit. You can still edit, approve, "
+                "and download the drafts below.")
+    if clicked:
         try:
             _generate_drafts(flagged, instructor_name, course_name)
         except RuntimeError as e:  # missing API key
             st.error(str(e))
             return
-        has_drafts = True
+        st.rerun()  # redraw so the button and usage counter reflect the new drafts
 
     if not has_drafts:
         return
 
     drafts = st.session_state.drafts
+    if st.session_state.get("not_drafted"):
+        st.info(f"Drafted the {len(drafts)} highest-risk students. "
+                f"{st.session_state.not_drafted} more weren't drafted because of the "
+                f"{MAX_DRAFTS_PER_SESSION}-draft demo limit.")
     current_ids = set(flagged["student_id"])
-    if {d["student_id"] for d in drafts} != current_ids:
+    drafted_ids = {d["student_id"] for d in drafts}
+    if not drafted_ids <= current_ids or \
+            len(drafted_ids) + st.session_state.get("not_drafted", 0) != len(current_ids):
         st.warning("The flagged list changed since these drafts were made. "
-                   "Click **Redraft all messages** to match it.")
+                   "Click **Redraft** above to match it.")
 
     _time_summary(drafts)
 
@@ -145,7 +176,7 @@ def render_review(flagged):
             left.radio("Status", STATUSES, key=_status_key(sid), horizontal=True,
                        label_visibility="collapsed")
             right.button("Redraft", key=f"redraft_{sid}", on_click=_redraft_one,
-                         args=(d, instructor_name, course_name))
+                         args=(d, instructor_name, course_name), disabled=_drafts_left() <= 0)
 
     approved = [
         {"student_id": d["student_id"], "student_name": d["student_name"],

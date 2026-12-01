@@ -6,3 +6,6 @@ __pycache__/
 
 # Secrets: your Claude API key lives here. Never commit it.
 .env
+
+# Streamlit secrets (holds the API key when deployed). Never commit it.
+.streamlit/secrets.toml
